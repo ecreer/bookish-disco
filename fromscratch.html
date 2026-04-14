@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Hiking & Outdoors Page</title>
+
+  <!-- Link to external stylesheet -->
+  <link rel="stylesheet" href="css/fromscratch.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <div class="nav">
+    <a href="index.html">← Back to Professional Site</a>
+    <a href="#top">Top</a>
+    <a href="#trails">Trails</a>
+    <a href="#video">Video</a>
+    <a href="#data">Data</a>
+  </div>
+
+  <!-- Header Section -->
+  <div class="header" id="top">
+    <h1>Hiking & The Outdoors 🌲</h1>
+    <p>This page is about something I love: exploring nature, hiking trails, and being outside.</p>
+  </div>
+
+  <!-- Image Section -->
+  <div class="section">
+    <h2>Why I Love Hiking</h2>
+    <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470" alt="Hiking Mountains" class="main-img" />
+    <p>Hiking helps me disconnect, think clearly, and challenge myself physically and mentally.</p>
+  </div>
+
+  <!-- Lists Section (Nested List Requirement) -->
+  <div class="section" id="trails">
+    <h2>My Hiking Routine</h2>
+    <ol>
+      <li>Preparation
+        <ul>
+          <li>Check weather</li>
+          <li>Pack water & snacks</li>
+          <li>Wear proper shoes</li>
+        </ul>
+      </li>
+      <li>Types of Trails
+        <ul>
+          <li>Mountain hikes</li>
+          <li>Forest trails</li>
+          <li>Desert hikes</li>
+        </ul>
+      </li>
+      <li>Post-Hike
+        <ul>
+          <li>Stretch</li>
+          <li>Hydrate</li>
+          <li>Reflect</li>
+        </ul>
+      </li>
+    </ol>
+  </div>
+
+  <!-- YouTube Embed (fixed) -->
+  <div class="section" id="video">
+    <h2>Epic Hiking Motivation</h2>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/Scxs7L0vhZ4" 
+      title="YouTube video player" frameborder="0" allowfullscreen></iframe>
+  </div>
+
+  <!-- Tableau Graph (fixed embed) -->
+  <div class="section" id="data">
+    <h2>Outdoor Activity Data</h2>
+
+    <div class='tableauPlaceholder' id='viz1710000000000' style='position: relative'>
+      <noscript>
+        <a href='#'>
+          <img alt='Tableau Visualization' src='https://public.tableau.com/static/images/Re/RegionalSampleWorkbook/Storms/1_rss.png' style='border: none' />
+        </a>
+      </noscript>
+
+      <object class='tableauViz' width='100%' height='500' style='display:none;'>
+        <param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' />
+        <param name='embed_code_version' value='3' />
+        <param name='path' value='views/RegionalSampleWorkbook/Storms' />
+        <param name='toolbar' value='yes' />
+      </object>
+    </div>
+
+    <script type='text/javascript'>
+      var divElement = document.getElementById('viz1710000000000');
+      var vizElement = divElement.getElementsByTagName('object')[0];
+      vizElement.style.display = 'block';
+      var scriptElement = document.createElement('script');
+      scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
+      vizElement.parentNode.insertBefore(scriptElement, vizElement);
+    </script>
+
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    <p>Built from scratch using HTML & CSS 🌄</p>
+    <a href="#top">Back to Top ↑</a>
+  </div>
+
+</body>
+</html>
